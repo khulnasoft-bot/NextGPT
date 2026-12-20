@@ -176,8 +176,8 @@ importers:
         specifier: ^1.0.4
         version: 1.32.2(supports-color@8.1.1)(zod@4.6.7)
       '@next/third-parties':
-        specifier: ^15.5.31
-        version: 15.5.31(next@15.5.31(@babel/core@7.29.13(supports-color@8.1.1))(@types/node@20.19.43)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.108.2))(react@19.3.1)
+        specifier: ^16.5.2
+        version: 16.5.2(next@15.5.31(@babel/core@7.29.13(supports-color@8.1.1))(@types/node@20.19.43)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.108.2))(react@19.3.1)
       '@svgr/webpack':
         specifier: ^6.5.1
         version: 6.5.1(supports-color@8.1.1)
@@ -1613,10 +1613,10 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@next/third-parties@15.5.31':
-    resolution: {integrity: sha512-U16v/LYiz9TA4DcXIPhfo80MB7SroBMCbMvqTtzFT2x7CGRvjHs2vfXfyLrHowUQi5UIYXAlCszgb7BQ6NPEww==}
+  '@next/third-parties@16.5.2':
+    resolution: {integrity: sha512-XKG9HkO2Muo2b6y9yxn2PMSfhHSUaR3wowQ0FsomrUJ6Snt5RFbMD/QAZolGxV5oj7MCpIOG+g6AdpY6gW8xgw==}
     peerDependencies:
-      next: ^13.0.0 || ^14.0.0 || ^15.0.0
+      next: ^13.0.0 || ^14.0.0 || ^15.0.0 || ^16.0.0
       react: ^18.2.0 || 19.0.0-rc-de68d2f4-20241204 || ^19.0.0
 
   '@nodelib/fs.scandir@2.1.5':
@@ -7291,7 +7291,7 @@ snapshots:
   '@next/swc-win32-x64-msvc@15.5.31':
     optional: true
 
-  '@next/third-parties@15.5.31(next@15.5.31(@babel/core@7.29.13(supports-color@8.1.1))(@types/node@20.19.43)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.108.2))(react@19.3.1)':
+  '@next/third-parties@16.5.2(next@15.5.31(@babel/core@7.29.13(supports-color@8.1.1))(@types/node@20.19.43)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.108.2))(react@19.3.1)':
     dependencies:
       next: 15.5.31(@babel/core@7.29.13(supports-color@8.1.1))(@types/node@20.19.43)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.108.2)
       react: 19.3.1
