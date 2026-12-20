@@ -18,7 +18,7 @@ while :; do
     exit 1
   fi
 
-  page_ids=$(jq -r '(.deployments // .)[]? | .uid? // .id? // empty' <<< "$listing")
+  page_ids=$(jq -r 'if type == "array" then .[] elif (.deployments? | type) == "array" then .deployments[] else error("unexpected Vercel response") end | .uid // .id // error("deployment missing ID")' <<< "$listing")
   while IFS= read -r deployment_id; do
     [[ -n "$deployment_id" ]] || continue
     if [[ ! "$deployment_id" =~ ^[[:alnum:]_-]+$ ]]; then
@@ -28,7 +28,7 @@ while :; do
     deployments+=("$deployment_id")
   done <<< "$page_ids"
 
-  next_cursor=$(jq -r '.pagination.next // empty' <<< "$listing")
+  next_cursor=$(jq -r '(.pagination? // {}) | .next? // empty' <<< "$listing")
   if [[ -z "$next_cursor" ]]; then
     break
   fi
