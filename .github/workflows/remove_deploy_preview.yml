@@ -1,45 +1,26 @@
-name: Removedeploypreview
-
-permissions:
-  contents: read
-  statuses: write
-  pull-requests: write
-
-env:
-  VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
-  VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
-  VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
-  VERCEL_TEAM: ${{ secrets.VERCEL_TEAM }}
-  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+name: Remove deploy preview
 
 on:
   pull_request_target:
     types:
       - closed
 
+permissions:
+  contents: read
+
 jobs:
   delete-deployments:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v2
-
-      - name: Extract branch name
-        shell: bash
-        run: echo "branch=${GITHUB_HEAD_REF:-${GITHUB_REF#refs/heads/}}" >> $GITHUB_OUTPUT
-        id: extract_branch
-
-      - name: Hash branch name
-        uses: pplanel/hash-calculator-action@v1.3.1
-        id: hash_branch
-        with:
-          input: ${{ steps.extract_branch.outputs.branch }}
-          method: MD5
+      - uses: actions/checkout@v4
 
       - name: Install Vercel CLI
-        run: npm install --global vercel@latest
+        run: npm install --global vercel@69.6.0
 
       - name: Delete preview deployments
         env:
-          META_TAG: ${{ steps.hash_branch.outputs.digest }}
-        run: |
-          bash ./scripts/ci/delete-deployment-preview.sh
+          META_TAG: pr-${{ github.event.pull_request.number }}
+          VERCEL_TEAM: ${{ secrets.VERCEL_TEAM }}
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+        run: bash ./scripts/ci/delete-deployment-preview.sh

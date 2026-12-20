@@ -26,18 +26,6 @@ jobs:
         with:
           ref: ${{ github.event.pull_request.head.sha }}
 
-      - name: Extract branch name
-        shell: bash
-        run: echo "branch=${GITHUB_HEAD_REF:-${GITHUB_REF#refs/heads/}}" >> "$GITHUB_OUTPUT"
-        id: extract_branch
-
-      - name: Hash branch name
-        uses: pplanel/hash-calculator-action@v1.3.1
-        id: hash_branch
-        with:
-          input: ${{ steps.extract_branch.outputs.branch }}
-          method: MD5
-
       - name: Set Environment Variables
         id: set_env
         if: github.event_name == 'pull_request_target'
@@ -45,7 +33,7 @@ jobs:
           echo "VERCEL_ALIAS_DOMAIN=${{ github.event.pull_request.number }}-${{ github.workflow }}.${VERCEL_PR_DOMAIN_SUFFIX}" >> $GITHUB_OUTPUT
 
       - name: Install Vercel CLI
-        run: npm install --global vercel@latest
+        run: npm install --global vercel@69.6.0
 
       - name: Cache dependencies
         uses: actions/cache@v4
@@ -61,7 +49,7 @@ jobs:
       - name: Deploy Project Artifacts to Vercel
         id: vercel
         env:
-          META_TAG: ${{ steps.hash_branch.outputs.digest }}-${{ github.run_number }}-${{ github.run_attempt }}
+          META_TAG: pr-${{ github.event.pull_request.number }}
         run: |
           set -e
           vercel build --token=${VERCEL_TOKEN}
