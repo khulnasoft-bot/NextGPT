@@ -128,7 +128,7 @@
 
 1. [OpenAI API 키](https://platform.openai.com/account/api-keys)를 발급받습니다.
 2. 
-   [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FKhulnaSoft%2FNextGPT&env=OPENAI_API_KEY&env=CODE&project-name=chatgpt-next-web&repository-name=NextGPT) 버튼을 클릭해 Vercel에 배포합니다. `CODE`는 페이지 비밀번호라는 점을 기억하세요.
+   [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FKhulnaSoft%2FNextGPT&env=OPENAI_API_KEY&env=CODE&project-name=nextgpt&repository-name=NextGPT) 버튼을 클릭해 Vercel에 배포합니다. `CODE`는 페이지 비밀번호라는 점을 기억하세요.
 
 3. Enjoy :)
 
@@ -414,12 +414,12 @@ yarn dev
 ### Docker (권장)
 
 ```shell
-docker pull yidadaa/chatgpt-next-web
+docker pull khulnasoft/nextgpt
 
 docker run -d -p 3000:3000 \
    -e OPENAI_API_KEY=sk-xxxx \
    -e CODE=your-password \
-   yidadaa/chatgpt-next-web
+   khulnasoft/nextgpt
 ```
 
 서비스에 프록시를 사용하려면:
@@ -429,7 +429,7 @@ docker run -d -p 3000:3000 \
    -e OPENAI_API_KEY=sk-xxxx \
    -e CODE=your-password \
    -e PROXY_URL=http://localhost:7890 \
-   yidadaa/chatgpt-next-web
+   khulnasoft/nextgpt
 ```
 
 프록시에 인증이 필요한 경우:
@@ -445,7 +445,7 @@ docker run -d -p 3000:3000 \
    -e OPENAI_API_KEY=sk-xxxx \
    -e CODE=your-password \
    -e ENABLE_MCP=true \
-   yidadaa/chatgpt-next-web
+   khulnasoft/nextgpt
 ```
 
 ### 로컬 배포
@@ -478,7 +478,7 @@ bash <(curl -s https://raw.githubusercontent.com/KhulnaSoft/NextGPT/main/scripts
 
 ## 후원 (Donation)
 
-[Buy Me a Coffee](https://www.buymeacoffee.com/yidadaa)
+[Buy Me a Coffee](https://www.buymeacoffee.com/khulnasoft)
 
 ## 특별 감사 (Special Thanks)
 

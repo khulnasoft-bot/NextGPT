@@ -34,7 +34,7 @@ the store, and pulls `BLOB_READ_WRITE_TOKEN` into `.env.local`. Use
 ## Configure the app
 
 1. In Settings → Sync, select `VercelKv` or `VercelBlob`.
-2. Set a backup name (namespace). The default is `chatgpt-next-web`.
+2. Set a backup name (namespace). The default is `nextgpt`.
 3. Set a strong `VERCEL_STORAGE_ACCESS_KEY` in the deployment environment, then
    enter the same value in the Access Key field. The server rejects requests if
    the key is missing or does not match; Vercel Blob/KV sync remains unavailable

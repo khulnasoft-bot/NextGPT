@@ -127,7 +127,7 @@ English / [বাংলা](./docs/translations/README_BN.md) / [简体中文](.
 
 1. [OpenAI API কী](https://platform.openai.com/account/api-keys) নিন;
 2. ক্লিক করুন
-   [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FKhulnaSoft%2FNextGPT&env=OPENAI_API_KEY&env=CODE&project-name=chatgpt-next-web&repository-name=NextGPT), মনে রাখবেন, `CODE` আপনার পেজ পাসওয়ার্ড;
+   [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FKhulnaSoft%2FNextGPT&env=OPENAI_API_KEY&env=CODE&project-name=nextgpt&repository-name=NextGPT), মনে রাখবেন, `CODE` আপনার পেজ পাসওয়ার্ড;
 3. উপভোগ করুন :)
 
 ## FAQ
@@ -403,12 +403,12 @@ pnpm dev
 ### ডকার (সুপারিশকৃত)
 
 ```shell
-docker pull yidadaa/chatgpt-next-web
+docker pull khulnasoft/nextgpt
 
 docker run -d -p 3000:3000 \
    -e OPENAI_API_KEY=sk-xxxx \
    -e CODE=your-password \
-   yidadaa/chatgpt-next-web
+   khulnasoft/nextgpt
 ```
 
 আপনি একটি প্রক্সির পেছনে সার্ভিস শুরু করতে পারেন:
@@ -418,7 +418,7 @@ docker run -d -p 3000:3000 \
    -e OPENAI_API_KEY=sk-xxxx \
    -e CODE=your-password \
    -e PROXY_URL=http://localhost:7890 \
-   yidadaa/chatgpt-next-web
+   khulnasoft/nextgpt
 ```
 
 আপনার প্রক্সিতে পাসওয়ার্ড প্রয়োজন, ব্যবহার করুন:
@@ -434,7 +434,7 @@ docker run -d -p 3000:3000 \
    -e OPENAI_API_KEY=sk-xxxx \
    -e CODE=your-password \
    -e ENABLE_MCP=true \
-   yidadaa/chatgpt-next-web
+   khulnasoft/nextgpt
 ```
 
 ### শেল
@@ -463,7 +463,7 @@ bash <(curl -s https://raw.githubusercontent.com/KhulnaSoft/NextGPT/main/scripts
 
 ## দান
 
-[Buy Me a Coffee](https://www.buymeacoffee.com/yidadaa)
+[Buy Me a Coffee](https://www.buymeacoffee.com/khulnasoft)
 
 ## বিশেষ ধন্যবাদ
 

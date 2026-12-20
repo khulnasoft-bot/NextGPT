@@ -1,28 +1,29 @@
-#### 💻 变更类型 | Change Type
+#### 💻 পরিবর্তনের ধরন | Change Type
 
+<!-- পরিবর্তনের ধরন নির্বাচন করতে, [ ] কে [x] তে পরিবর্তন করুন। -->
 <!-- For change type, change [ ] to [x]. -->
 
-- [ ] feat    <!-- 引入新功能 | Introduce new features -->
-- [ ] fix    <!-- 修复 Bug | Fix a bug -->
-- [ ] refactor    <!-- 重构代码（既不修复 Bug 也不添加新功能） | Refactor code that neither fixes a bug nor adds a feature -->
-- [ ] perf    <!-- 提升性能的代码变更 | A code change that improves performance -->
-- [ ] style    <!-- 添加或更新不影响代码含义的样式文件 | Add or update style files that do not affect the meaning of the code -->
-- [ ] test    <!-- 添加缺失的测试或纠正现有的测试 | Adding missing tests or correcting existing tests -->
-- [ ] docs    <!-- 仅文档更新 | Documentation only changes -->
-- [ ] ci    <!-- 修改持续集成配置文件和脚本 | Changes to our CI configuration files and scripts -->
-- [ ] chore    <!-- 其他不修改 src 或 test 文件的变更 | Other changes that don’t modify src or test files -->
-- [ ] build    <!-- 进行架构变更 | Make architectural changes -->
+- [ ] feat    <!-- নতুন ফিচার যোগ করা | Introduce new features -->
+- [ ] fix    <!-- বাগ ঠিক করা | Fix a bug -->
+- [ ] refactor    <!-- কোড রিফ্যাক্টর করা (যা বাগ ফিক্সও নয়, নতুন ফিচারও নয়) | Refactor code that neither fixes a bug nor adds a feature -->
+- [ ] perf    <!-- পারফরম্যান্স উন্নত করার কোড পরিবর্তন | A code change that improves performance -->
+- [ ] style    <!-- কোডের অর্থ পরিবর্তন না করে স্টাইল ফাইল যোগ বা আপডেট করা | Add or update style files that do not affect the meaning of the code -->
+- [ ] test    <!-- অনুপস্থিত টেস্ট যোগ করা বা বিদ্যমান টেস্ট সংশোধন করা | Adding missing tests or correcting existing tests -->
+- [ ] docs    <!-- শুধুমাত্র ডকুমেন্টেশন পরিবর্তন | Documentation only changes -->
+- [ ] ci    <!-- CI কনফিগারেশন ফাইল এবং স্ক্রিপ্ট পরিবর্তন | Changes to our CI configuration files and scripts -->
+- [ ] chore    <!-- src বা test ফাইল পরিবর্তন না করা অন্যান্য পরিবর্তন | Other changes that don't modify src or test files -->
+- [ ] build    <!-- আর্কিটেকচারাল পরিবর্তন করা | Make architectural changes -->
 
-#### 🔀 变更说明 | Description of Change
+#### 🔀 পরিবর্তনের বর্ণনা | Description of Change
 
 <!-- 
-感谢您的 Pull Request ，请提供此 Pull Request 的变更说明
+আপনার Pull Request এর জন্য ধন্যবাদ, অনুগ্রহ করে এই Pull Request এর পরিবর্তনের বর্ণনা লিখুন
 Thank you for your Pull Request. Please provide a description above.
 -->
 
-#### 📝 补充信息 | Additional Information
+#### 📝 অতিরিক্ত তথ্য | Additional Information
 
 <!-- 
-请添加与此 Pull Request 相关的补充信息
+এই Pull Request এর সাথে সম্পর্কিত কোনো অতিরিক্ত তথ্য যোগ করুন
 Add any other context about the Pull Request here.
 -->

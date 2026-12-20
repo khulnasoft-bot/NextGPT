@@ -127,7 +127,7 @@ For enterprise inquiries, please contact: **business@nextgpt.khulnasoft.com**
 
 1. Get [OpenAI API Key](https://platform.openai.com/account/api-keys);
 2. Click
-   [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FKhulnaSoft%2FNextGPT&env=OPENAI_API_KEY&env=CODE&project-name=chatgpt-next-web&repository-name=NextGPT), remember that `CODE` is your page password;
+   [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FKhulnaSoft%2FNextGPT&env=OPENAI_API_KEY&env=CODE&project-name=nextgpt&repository-name=NextGPT), remember that `CODE` is your page password;
 3. Enjoy :)
 
 ## FAQ
@@ -414,12 +414,12 @@ pnpm dev
 ### Docker (Recommended)
 
 ```shell
-docker pull yidadaa/chatgpt-next-web
+docker pull khulnasoft/nextgpt
 
 docker run -d -p 3000:3000 \
    -e OPENAI_API_KEY=sk-xxxx \
    -e CODE=your-password \
-   yidadaa/chatgpt-next-web
+   khulnasoft/nextgpt
 ```
 
 You can start service behind a proxy:
@@ -429,7 +429,7 @@ docker run -d -p 3000:3000 \
    -e OPENAI_API_KEY=sk-xxxx \
    -e CODE=your-password \
    -e PROXY_URL=http://localhost:7890 \
-   yidadaa/chatgpt-next-web
+   khulnasoft/nextgpt
 ```
 
 If your proxy needs password, use:
@@ -445,7 +445,7 @@ docker run -d -p 3000:3000 \
    -e OPENAI_API_KEY=sk-xxxx \
    -e CODE=your-password \
    -e ENABLE_MCP=true \
-   yidadaa/chatgpt-next-web
+   khulnasoft/nextgpt
 ```
 
 ### Shell
@@ -474,7 +474,7 @@ If you want to add a new translation, read this [document](./docs/guides/transla
 
 ## Donation
 
-[Buy Me a Coffee](https://www.buymeacoffee.com/yidadaa)
+[Buy Me a Coffee](https://www.buymeacoffee.com/khulnasoft)
 
 ## Special Thanks
 
